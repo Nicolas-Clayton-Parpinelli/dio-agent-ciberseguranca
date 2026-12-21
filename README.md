@@ -28,7 +28,7 @@ Toda falha sai no mesmo formato, e a severidade vem de uma matriz, não da impre
 | **Médio** | Baixa | Média | Alta |
 | **Baixo** | Baixa | Baixa | Média |
 
-Assim dá para comparar casos diferentes, como um SQL Injection e um servidor mal configurado, e decidir o que corrigir primeiro.
+Assim dá para comparar casos diferentes, como um SQL Injection e um banco com senha em texto puro, e decidir o que corrigir primeiro.
 
 ## Como rodar
 
